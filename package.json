@@ -51,7 +51,7 @@
     "@stdlib/ndarray-base-ctor": "^0.3.1",
     "@stdlib/ndarray-base-from-scalar": "^0.2.3",
     "@stdlib/ndarray-data-buffer": "^0.2.3",
-    "@stdlib/ndarray-from-scalar": "^0.3.1",
+    "@stdlib/ndarray-tensor0d-generic": "github:stdlib-js/ndarray-tensor0d-generic#main",
     "@stdlib/ndarray-to-array": "^0.2.2",
     "@stdlib/ndarray-zeros": "^0.3.1",
     "@stdlib/string-format": "^0.2.3",
